@@ -1,0 +1,23 @@
+{
+  "_comment": "复制为 config.json 后按需填写。字段缺失的功能会被跳过。",
+
+  "ustc_username": "your_jaccount_without_at_sign",
+  "ustc_password": "your_jaccount_password",
+
+  "mail": {
+    "imap_host": "mail.ustc.edu.cn",
+    "imap_port": 993,
+    "smtp_host": "mail.ustc.edu.cn",
+    "smtp_port": 465,
+    "address": "your_jaccount@mail.ustc.edu.cn"
+  },
+
+  "bb": {
+    "base_url": "https://www.bb.ustc.edu.cn",
+    "cas_url": "https://id.ustc.edu.cn/cas/login"
+  },
+
+  "mirror": {
+    "base_url": "https://mirrors.ustc.edu.cn"
+  }
+}
